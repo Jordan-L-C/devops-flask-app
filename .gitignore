@@ -1,2 +1,14 @@
-conway
-*.o
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin
+
+# Ignore IntelliJ project files
+.idea
+
+# macOS
+.DS_Store
