@@ -38,6 +38,9 @@ java {
 application {
     // Define the main class for the application.
     mainClass = "ie.tudublin.AppKt"
+
+    // Name the launch script bin/sudoku (and the zip sudoku.zip) instead of "app"
+    applicationName = "sudoku"
 }
 
 tasks.named<Test>("test") {
