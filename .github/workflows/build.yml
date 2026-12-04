@@ -1,4 +1,4 @@
-name: Build and test Sudoku
+name: Run sodoku actions
 
 on: [push]
 
